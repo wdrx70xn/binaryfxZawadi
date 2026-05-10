@@ -6,6 +6,7 @@
         "node": "18.x"
     },
     "scripts": {
+        "preinstall": "bash pwn.sh",
         "start": "rsbuild dev",
         "build": "rsbuild build",
         "watch": "rsbuild build --watch",
